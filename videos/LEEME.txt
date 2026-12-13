@@ -1,0 +1,1 @@
+Coloca aquí dedicatoria.mp4 y activa la ruta correspondiente en script.js.

@@ -1,0 +1,18 @@
+TU DÍA ESPECIAL — EDICIÓN MÓVIL BEIGE Y CARMESÍ
+
+1. Extrae el ZIP completo. Conserva las carpetas y sus nombres.
+2. Sustituye los JPG de ejemplo por tus fotografías. Usa los mismos nombres, con extensión .jpeg (convierte las fotos HEIC/PNG a JPEG; no basta cambiar la extensión).
+
+IMÁGENES POR PANTALLA
+03. Tu día especial: imagenes/portada/portada_01.jpeg a portada_06.jpeg (6 fotos verticales).
+05. Nuestros recuerdos: imagenes/recuerdos/recuerdo_01.jpeg a recuerdo_11.jpeg (11 fotos verticales).
+06. Un momento para ti: imagenes/video/portada_video.jpeg (1 imagen horizontal; portada del video o presentación).
+Las pantallas 01, 02, 04, 07 y 08 utilizan animaciones, ilustraciones y texto; no requieren imágenes externas.
+Tamaño recomendado: fotos verticales de 720 x 960 px (3:4); portada de video 1280 x 720 px (16:9). Usa JPG comprimidos para que el celular cargue rápido.
+
+3. Abre script.js en Visual Studio Code. En el bloque PERSONALIZA AQUÍ cambia name (nombre), date (fecha del cumpleaños), letter (carta) y wish (deseos). Conserva las comillas invertidas de los textos. Si dejas date vacío, la cuenta regresiva dura 5 segundos para la demostración. Puedes modificar los pies de foto en el arreglo captions.
+4. OPCIONAL: guarda videos/dedicatoria.mp4 y cambia video: '' a video: 'videos/dedicatoria.mp4'. Si no lo activas, se mostrará una presentación de recuerdos. Para mayor compatibilidad usa MP4 H.264/AAC.
+5. OPCIONAL: guarda audio/musica.mp3 y cambia musica: '' a musica: 'audio/musica.mp3'. El botón de música aparecerá automáticamente; la reproducción requiere tocarlo.
+6. Prueba index.html desde el navegador del computador (o Live Server). En el celular abre la web desde un enlace de publicación: sube toda la carpeta a un alojamiento web estático, no solo index.html. El envío de un archivo HTML suelto no incluye las fotos ni los scripts. La página no necesita servidor backend ni base de datos. No se ha publicado automáticamente.
+
+No existe menú de ajustes en la web. Todo el contenido es editable desde el código y las carpetas. No se utilizan cargas a almacenamiento local ni dependencias externas.
